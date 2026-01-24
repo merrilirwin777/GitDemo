@@ -26,6 +26,7 @@ public class LoginStepDefinition {
 
 		login = new LoginPage(driver);
 		login.login(username, password);
+		System.out.println("Here the login is made - i am gitdemo");
 	}
 	
 	@When("User enters valid username and password And Clicks on Login button")
