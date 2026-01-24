@@ -26,7 +26,7 @@ public class LoginStepDefinition {
 
 		login = new LoginPage(driver);
 		login.login(username, password);
-		System.out.println("Here the login is made - i am gitdemo");
+		System.out.println("Here the multiple login is made - i am gitdemo");
 	}
 	
 	@When("User enters valid username and password And Clicks on Login button")
@@ -34,6 +34,7 @@ public class LoginStepDefinition {
 
 		login = new LoginPage(driver);
 		login.login("standard_user","secret_sauce");
+		System.out.println("Here the single login is made - i am gitMavenX");
 	}
 
 	@Then("User should be navigated to home page")
